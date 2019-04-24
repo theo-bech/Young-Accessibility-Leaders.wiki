@@ -1,16 +1,14 @@
-# **Designing a course on Assistive Technology**
-
 ### *A Teacher’s Guide*
 
 *Theodore Bechlivanis, Chemical Engineering Undergraduate at the Aristotle University of Thessaloniki, Mozilla Open Leader*
 
 ### Table of Contents
 
-1. [Introduction](#i.-introduction)
-2. [Getting started](#ii.-getting-started)
-3. [Groundwork](#iii.-groundwork)
-4. [Preparing the course materials](#iv.-preparing-the-course-materials)
-5. [Potential problems and solutions](#v.-potential-problems-and-solutions)
+1. [Introduction](#i-introduction)
+2. [Getting started](#ii-getting-started)
+3. [Groundwork](#iii-groundwork)
+4. [Preparing the course materials](#iv-preparing-the-course-materials)
+5. [Potential problems and solutions](#v-potential-problems-and-solutions)
 
 ## I. Introduction 
 
