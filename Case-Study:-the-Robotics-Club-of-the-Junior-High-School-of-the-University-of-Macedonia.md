@@ -1,3 +1,5 @@
+*Theodore Bechlivanis, Chemical Engineering Undergraduate at the Aristotle University of Thessaloniki, Mozilla Open Leader*
+
 ## Table of Contents
 
 1. [Introduction](#i-introduction)
