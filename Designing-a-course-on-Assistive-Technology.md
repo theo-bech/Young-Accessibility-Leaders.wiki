@@ -42,7 +42,7 @@ Depending on your country’s educational system, the subject and the grade you 
 4. How do these competencies, as well as the overall technical nature of the project, fit into your institution’s curriculum and educational policy?
 5. Can the school meet the project’s equipment requirements with its current infrastructure? If not, what is the cost of the extra equipment needed?
 
-Question 3 is particularly important in subjects without definitive guidelines, such as after-school clubs or activities and term-long research projects. If you are teaching any of the latter, it is particularly important to know what competencies your students are already acquainted with and adjust the learning objectives accordingly. It isn’t unusual to have a wide range of skills in the same class. In another page of this wiki, you will find a [case study](!!!!!!!!!!!!!!!!) that details one example of students with different degrees of technical competency and how assigning rotating roles helped strengthen each student’s weaker points without jeopardizing classroom teamwork and engagement. 
+Question 3 is particularly important in subjects without definitive guidelines, such as after-school clubs or activities and term-long research projects. If you are teaching any of the latter, it is particularly important to know what competencies your students are already acquainted with and adjust the learning objectives accordingly. It isn’t unusual to have a wide range of skills in the same class. In another page of this wiki, you will find a [case study](https://github.com/theo-bech/Young-Accessibility-Leaders/wiki/Case-Study:-the-Robotics-Club-of-the-Junior-High-School-of-the-University-of-Macedonia#iv-project) that details one example of students with different degrees of technical competency and how assigning rotating roles helped strengthen each student’s weaker points without jeopardizing classroom teamwork and engagement. 
 
 Questions 1, 4, and 5 are unique to each educational system or institution and it is likely that you already have specific guidelines set by your school’s administration or your country’s Ministry of Education. Another project management-related question you need to be ready to answer is the amount of time the lessons are going to take, and how that fits within the time frame of your school’s curriculum. 
 
@@ -69,7 +69,7 @@ Given some assistive tools are relatively easy to make and have the potential to
 
 ### Building the Project in Advance
 
-As with every hands-on exercise meant to be implemented in the classroom, it’s well-advised to try building the project on your own before the lessons begin. This will help you identify any issues that might potentially arise and get a head start on troubleshooting. Depending on your pedagogic approach and the amount of time you are willing to spend building this project in class, it’s a good idea to integrate troubleshooting into the learning process. This will demonstrate how problem solving is an inextricable part of engineering and give your students a more realistic understanding of troubleshooting in tech.   
+As with every hands-on exercise meant to be implemented in the classroom, it’s well-advised to try building the project on your own before the lessons begin. This will help you identify any issues that might potentially arise and get a head start on troubleshooting. Depending on your pedagogic approach and the amount of time you are willing to spend building this project in class, it’s a good idea to integrate troubleshooting into the learning process. This will demonstrate how problem-solving is an inextricable part of engineering and give your students a more realistic understanding of troubleshooting in tech.   
 
 ### Preparing the Learning Materials
 
@@ -84,7 +84,7 @@ The students in your class will need a visual reference to better understand you
 
 ### Preparing Side Activities and Homework
 
-You can choose to assign homework or after class exercises to keep your students engaged. Giving out assignments can allow you to focus on the hands-on aspects of the project during class and encourage students to explore the accessibility issues being addressed in more depth. You can find examples in the [case study](!!!!!!!!!!!).
+You can choose to assign homework or after class exercises to keep your students engaged. Giving out assignments can allow you to focus on the hands-on aspects of the project during class and encourage students to explore the accessibility issues being addressed in more depth. You can find examples in the [case study](https://github.com/theo-bech/Young-Accessibility-Leaders/wiki/Case-Study:-the-Robotics-Club-of-the-Junior-High-School-of-the-University-of-Macedonia#iv-project).
 
 ### Submitting  your Project to Young Accessibility Leaders
 
